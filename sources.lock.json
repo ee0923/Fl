@@ -1,0 +1,15 @@
+{
+  "name": "FlClash",
+  "repository": "https://github.com/concord-net/FlClash.git",
+  "ref": "v0.9.5",
+  "commit": "deba70d80d2af509171f9c6465de9d14719f0399",
+  "guards": [
+    "pubspec.yaml",
+    "pubspec.lock",
+    "core/go.mod",
+    "core/go.sum",
+    "build_config.yaml",
+    "plugins/rust_api/rust/Cargo.lock",
+    "services/helper/Cargo.lock"
+  ]
+}
